@@ -1,1 +1,1 @@
-[Tutorial Video](https://www.youtube.com/watch?v=Td7_5P5n2qI)
+[Tutorial Video](https://www.linkedin.com/posts/abdulraheemsiddiqui_qgis-plugin-impervious-activity-6774360869229924352-laS1/)
