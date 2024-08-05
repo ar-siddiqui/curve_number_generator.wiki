@@ -118,9 +118,8 @@ We collect personal information that you voluntarily provide to us when you expr
 
 **Sensitive Information.** We do not process sensitive information.
 
+**Usage Information.** We collect anonymous information about your AOI in the plugin each time you use the plugin.
   
-
-All personal information that you provide to us must be true, complete, and accurate, and you must notify us of any changes to such personal information.
 
   
 
